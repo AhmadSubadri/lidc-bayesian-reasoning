@@ -1,0 +1,7 @@
+tanda_morfologi,P_given_ganas,P_given_jinak,likelihood_ratio
+spiculation >= 4,0.198,0.03,6.54
+lobulation >= 4,0.167,0.034,4.89
+margin <= 2 (tidak tegas),0.148,0.099,1.49
+calcification = 3 (solid),0.002,0.271,0.01
+calcification = 6 (absent),0.99,0.686,1.44
+subtlety >= 4 (jelas),0.898,0.529,1.7

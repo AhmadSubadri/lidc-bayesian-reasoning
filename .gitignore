@@ -1,0 +1,32 @@
+# Raw dataset & extracted XML (download directly from TCIA)
+LIDC-XML-only.zip
+*.zip
+xml/
+**/xml/
+lidc_annotations.csv
+nodules_clustered_all.csv
+bn_lidc*/
+
+# Large raw prediction dumps (regenerable from notebook)
+cv_predictions.csv
+cv_predictions_protokolC.csv
+
+# Manuscripts & conference templates (keep private before publication)
+*.docx
+*.doc
+*.pdf
+~$*
+template conference/
+
+# Legacy drafts / superseded figures
+v3_bn_lidc_judul1*.ipynb
+gambar0_alur_eksperimen.png
+
+# Python, Jupyter & OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

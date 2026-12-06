@@ -1,0 +1,9 @@
+skenario,p_bn_oof_mean,p_bn_oof_sd,p_empiris_oof,n_oof,abs_err
+spiculation = 5 (sangat kuat),0.603,0.011,0.607,56,0.004
+spiculation = 5 & margin = 1 (tidak tegas),0.671,0.077,0.0,1,0.671
+lobulation = 5 (sangat kuat),0.457,0.042,0.452,42,0.004
+spiculation = 1 & margin = 5 (tajam),0.15,0.022,0.131,786,0.019
+calcification = 3 (solid),0.171,0.142,0.004,260,0.168
+calcification = 6 (absent) & spiculation = 4,0.718,0.08,0.824,74,0.106
+subtlety = 5 & texture = 5 (solid),0.56,0.016,0.549,652,0.011
+subtlety = 1 (sangat samar) & calcification = 6,0.114,0.022,0.107,75,0.007

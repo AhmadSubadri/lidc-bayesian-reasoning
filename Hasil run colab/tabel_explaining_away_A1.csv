@@ -1,0 +1,9 @@
+kasus,tahap_bukti,P_ganas,entropi_bit,P_spic_tinggi
+Kasus A (Kalsifikasi Solid Meredam Kecurigaan),Prior (tanpa bukti),0.389,0.964,0.096
+Kasus A (Kalsifikasi Solid Meredam Kecurigaan),+ subtlety = 5 (sangat jelas),0.576,0.983,0.121
+Kasus A (Kalsifikasi Solid Meredam Kecurigaan),+ lobulation = 4 (berlobus),0.903,0.458,0.437
+Kasus A (Kalsifikasi Solid Meredam Kecurigaan),+ calcification = 3 (solid) -> Explaining Away!,0.034,0.212,0.172
+Kasus B (Eskalasi Bukti Morfologi Ganas),Prior (tanpa bukti),0.389,0.964,0.096
+Kasus B (Eskalasi Bukti Morfologi Ganas),+ calcification = 6 (tidak ada kalsifikasi),0.479,0.999,0.111
+Kasus B (Eskalasi Bukti Morfologi Ganas),+ margin = 2 (kurang tegas),0.478,0.999,0.166
+Kasus B (Eskalasi Bukti Morfologi Ganas),+ spiculation = 5 (spikulasi kuat),0.73,0.842,

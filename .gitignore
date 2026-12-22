@@ -1,8 +1,10 @@
 # Raw dataset & extracted XML (download directly from TCIA)
 LIDC-XML-only.zip
 *.zip
+*.xml
 xml/
 **/xml/
+tcia-lidc-xml/
 lidc_annotations.csv
 nodules_clustered_all.csv
 bn_lidc*/
@@ -11,12 +13,15 @@ bn_lidc*/
 cv_predictions.csv
 cv_predictions_protokolC.csv
 
-# Manuscripts & conference templates (keep private before publication)
+# Manuscripts, slides & conference templates (keep private before publication)
 *.docx
 *.doc
 *.pdf
+*.pptx
+*.ppt
 ~$*
 template conference/
+Template Conference/
 
 # Legacy drafts / superseded figures
 v3_bn_lidc_judul1*.ipynb
